@@ -17,7 +17,7 @@
 	<classpathentry kind="lib" path="lib/network-26.0.45.jar"/>
 	<classpathentry kind="lib" path="lib/proxyautoconfig-26.1.7.jar"/>
 	<classpathentry kind="lib" path="lib/soderer-utilities-26.3.10.jar"/>
-	<classpathentry kind="lib" path="lib/csv-26.1.16.jar"/>
+	<classpathentry kind="lib" path="lib/csv-26.2.0.jar"/>
 	<classpathentry kind="lib" path="lib/soderer-applicationbase-26.0.70.jar"/>
 	<classpathentry kind="lib" path="lib/soderer-console-26.0.18.jar"/>
 	<classpathentry kind="lib" path="lib/soderer-crypto-26.0.38.jar"/>

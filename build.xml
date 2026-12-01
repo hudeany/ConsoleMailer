@@ -21,7 +21,7 @@
 	<property name="angus-mail.version" value="2.0.5" />
 	<property name="angus-activation.version" value="2.0.3" />
 	<property name="dkim.version" value="26.1.11" />
-	<property name="csv.version" value="26.1.16" />
+	<property name="csv.version" value="26.2.0" />
 	<property name="json.version" value="26.2.20" />
 	<property name="proxyautoconfig.version" value="26.1.7" />
 	<property name="network.version" value="26.0.45" />
